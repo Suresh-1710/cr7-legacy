@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CR7 — The Legend Lives</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+    <div class="nav-logo">CR7</div>
+    <ul id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#timeline">Career</a></li>
+        <li><a href="#achievements">Trophies</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#fanwall">Fan Wall</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-content">
+        <div class="hero-eyebrow">The Legend · CR7 · GOAT</div>
+        <h1>CRISTIANO<span>RONALDO</span></h1>
+        <p class="hero-sub">The Greatest of All Time</p>
+        <div class="hero-badges">
+            <div class="badge"><span>5× Ballon d'Or</span></div>
+            <div class="badge"><span>850+ Goals</span></div>
+            <div class="badge"><span>SIUUUU</span></div>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="hero-stat-num" data-count="900" data-suffix="+">0</span>
+                <span class="hero-stat-label">Career Goals</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-num" data-count="35" data-suffix="+">0</span>
+                <span class="hero-stat-label">Trophies</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-num" data-count="5" data-suffix="×">0</span>
+                <span class="hero-stat-label">Ballon d'Or</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-num" data-count="140" data-suffix="+">0</span>
+                <span class="hero-stat-label">International Goals</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- DID YOU KNOW -->
+<div class="did-you-know">
+    <div class="dyk-label">⚡ Did You Know?</div>
+    <div class="dyk-fact" id="dyk-fact">Loading...</div>
+    <div class="dyk-dots" id="dyk-dots"></div>
+</div>
+
+<!-- STATS -->
+<section id="stats">
+    <div class="stats-grid">
+        <div class="stat-card fade-in">
+            <div class="stat-icon">⚽</div>
+            <span class="stat-num" data-count="900" data-suffix="+">0</span>
+            <div class="stat-label">Career Goals</div>
+        </div>
+        <div class="stat-card fade-in">
+            <div class="stat-icon">🤝</div>
+            <span class="stat-num" data-count="250" data-suffix="+">0</span>
+            <div class="stat-label">Career Assists</div>
+        </div>
+        <div class="stat-card fade-in">
+            <div class="stat-icon">🏆</div>
+            <span class="stat-num" data-count="35" data-suffix="+">0</span>
+            <div class="stat-label">Major Trophies</div>
+        </div>
+        <div class="stat-card fade-in">
+            <div class="stat-icon">🥇</div>
+            <span class="stat-num" data-count="5" data-suffix="×">0</span>
+            <div class="stat-label">Ballon d'Or</div>
+        </div>
+        <div class="stat-card fade-in">
+            <div class="stat-icon">🌍</div>
+            <span class="stat-num" data-count="140" data-suffix="+">0</span>
+            <div class="stat-label">Portugal Goals</div>
+        </div>
+    </div>
+</section>
+
+<!-- CAREER TIMELINE -->
+<section id="timeline">
+    <div class="container" style="max-width:1000px;width:100%;padding:0 2rem;">
+        <div class="section-header">
+            <div class="section-eyebrow">The Journey</div>
+            <h2 class="section-title">Career <em>Timeline</em></h2>
+        </div>
+
+        <div class="timeline-wrap">
+            <div class="timeline-axis"></div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-card">
+                    <div class="timeline-club club-sporting">Sporting CP</div>
+                    <div class="timeline-years">1997 — 2003</div>
+                    <p class="timeline-text">Ronaldo's journey began at Sporting CP's youth academy in Lisbon. His raw talent and relentless drive caught the eye of scouts from across Europe, and he caught the attention of Sir Alex Ferguson in a pre-season friendly in 2003.</p>
+                    <div class="timeline-trophies">
+                        <span class="trophy-tag">Academy Graduate</span>
+                        <span class="trophy-tag">Pro Debut 2002</span>
+                    </div>
+                </div>
+                <div class="timeline-dot"><div class="timeline-dot-inner"></div></div>
+                <div class="timeline-empty"></div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-empty"></div>
+                <div class="timeline-dot"><div class="timeline-dot-inner"></div></div>
+                <div class="timeline-card">
+                    <div class="timeline-club club-manutd">Manchester United</div>
+                    <div class="timeline-years">2003 — 2009</div>
+                    <p class="timeline-text">Six transformative years at Old Trafford. CR7 evolved from an exciting winger into a complete, unstoppable forward. He won his first Ballon d'Or in 2008 and scored 42 goals in the 07/08 season alone.</p>
+                    <div class="timeline-trophies">
+                        <span class="trophy-tag">3× Premier League</span>
+                        <span class="trophy-tag">Champions League</span>
+                        <span class="trophy-tag">Ballon d'Or '08</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-card">
+                    <div class="timeline-club club-realmadrid">Real Madrid</div>
+                    <div class="timeline-years">2009 — 2018</div>
+                    <p class="timeline-text">Nine legendary seasons at the Bernabéu. The most prolific phase of his career. He became Real Madrid's all-time top scorer, shattering records year after year, and won four Champions League titles.</p>
+                    <div class="timeline-trophies">
+                        <span class="trophy-tag">4× UCL</span>
+                        <span class="trophy-tag">2× La Liga</span>
+                        <span class="trophy-tag">3× Ballon d'Or</span>
+                    </div>
+                </div>
+                <div class="timeline-dot"><div class="timeline-dot-inner"></div></div>
+                <div class="timeline-empty"></div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-empty"></div>
+                <div class="timeline-dot"><div class="timeline-dot-inner"></div></div>
+                <div class="timeline-card">
+                    <div class="timeline-club club-juventus">Juventus</div>
+                    <div class="timeline-years">2018 — 2021</div>
+                    <p class="timeline-text">Proved himself in Serie A, conquering a third major European league. Delivered stunning performances including an iconic bicycle kick against his future club. Won 2 consecutive Serie A titles.</p>
+                    <div class="timeline-trophies">
+                        <span class="trophy-tag">2× Serie A</span>
+                        <span class="trophy-tag">Coppa Italia</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-card">
+                    <div class="timeline-club club-nassr">Al-Nassr & Legacy</div>
+                    <div class="timeline-years">2023 — Present</div>
+                    <p class="timeline-text">Continues to break records in Saudi Arabia while cementing his status as the greatest to ever do it. Over 900 career goals and counting — a number no player in history has reached.</p>
+                    <div class="timeline-trophies">
+                        <span class="trophy-tag">900+ Goals</span>
+                        <span class="trophy-tag">Legend</span>
+                    </div>
+                </div>
+                <div class="timeline-dot"><div class="timeline-dot-inner"></div></div>
+                <div class="timeline-empty"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+    <div class="container" style="max-width:1100px;width:100%;padding:0 2rem;">
+        <div class="section-header">
+            <div class="section-eyebrow">Hall of Fame</div>
+            <h2 class="section-title">Trophy <em>Cabinet</em></h2>
+        </div>
+        <div class="achievements-grid">
+            <div class="achievement-card fade-in">
+                <div class="ach-num">5</div>
+                <div class="ach-icon">🏆</div>
+                <div class="ach-title">Ballon d'Or</div>
+                <div class="ach-detail">2008 · 2013 · 2014 · 2016 · 2017 — Joint world record with Messi</div>
+            </div>
+            <div class="achievement-card fade-in">
+                <div class="ach-num">900</div>
+                <div class="ach-icon">⚽</div>
+                <div class="ach-title">900+ Career Goals</div>
+                <div class="ach-detail">The only player in history to score 900+ professional goals</div>
+            </div>
+            <div class="achievement-card fade-in">
+                <div class="ach-num">4</div>
+                <div class="ach-icon">🥇</div>
+                <div class="ach-title">Champions League</div>
+                <div class="ach-detail">2008 · 2014 · 2016 · 2017 · 2018 — Most UCL wins by an outfield player</div>
+            </div>
+            <div class="achievement-card fade-in">
+                <div class="ach-num">30</div>
+                <div class="ach-icon">👑</div>
+                <div class="ach-title">35+ Trophies</div>
+                <div class="ach-detail">Across England, Spain, Italy and Saudi Arabia</div>
+            </div>
+            <div class="achievement-card fade-in">
+                <div class="ach-num">140</div>
+                <div class="ach-icon">🌍</div>
+                <div class="ach-title">Portugal's GOAT</div>
+                <div class="ach-detail">World's all-time international top scorer — 140+ goals</div>
+            </div>
+            <div class="achievement-card fade-in">
+                <div class="ach-num">⭐</div>
+                <div class="ach-icon">🎖️</div>
+                <div class="ach-title">Euro 2016 Winner</div>
+                <div class="ach-detail">Led Portugal to their first-ever major international trophy</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <div class="container" style="max-width:1200px;width:100%;padding:0 2rem;">
+        <div class="section-header">
+            <div class="section-eyebrow">Iconic Moments</div>
+            <h2 class="section-title">The <em>Gallery</em></h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item fade-in" onclick="openLightbox('ronaldo-celebration.jpg')">
+                <img src="ronaldo-celebration.jpg" alt="Celebration">
+                <div class="gallery-overlay">
+                    <span class="gallery-label">Celebration</span>
+                </div>
+                <div class="gallery-expand">⤢</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox('ronaldo-power-shot.jpg')">
+                <img src="ronaldo-power-shot.jpg" alt="Power Shot">
+                <div class="gallery-overlay">
+                    <span class="gallery-label">Power Shot</span>
+                </div>
+                <div class="gallery-expand">⤢</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox('ronaldo-in-action.jpg')">
+                <img src="ronaldo-in-action.jpg" alt="In Action">
+                <div class="gallery-overlay">
+                    <span class="gallery-label">In Action</span>
+                </div>
+                <div class="gallery-expand">⤢</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox('ronaldo-victory.jpg')">
+                <img src="ronaldo-victory.jpg" alt="Victory">
+                <div class="gallery-overlay">
+                    <span class="gallery-label">Victory</span>
+                </div>
+                <div class="gallery-expand">⤢</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox('ronaldo-leadership.jpg')">
+                <img src="ronaldo-leadership.jpg" alt="Leadership">
+                <div class="gallery-overlay">
+                    <span class="gallery-label">Leadership</span>
+                </div>
+                <div class="gallery-expand">⤢</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox('ronaldo-header.jpg')">
+                <img src="ronaldo-header.jpg" alt="Header King">
+                <div class="gallery-overlay">
+                    <span class="gallery-label">Header King</span>
+                </div>
+                <div class="gallery-expand">⤢</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-inner">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+</div>
+
+<!-- QUIZ -->
+<section id="quiz">
+    <div class="quiz-wrap">
+        <div class="section-header">
+            <div class="section-eyebrow">Test Your Knowledge</div>
+            <h2 class="section-title">Fan <em>Quiz</em></h2>
+        </div>
+        <div class="quiz-box">
+            <div id="quiz-intro" style="text-align: center; padding: 2rem;">
+                <p style="margin-bottom: 1rem; color: var(--muted);">Are you ready to test your knowledge? You have 15 seconds per question.</p>
+                <button class="quiz-btn" onclick="startQuiz()">Start Quiz →</button>
+            </div>
+            <div id="quiz-game" style="display: none;">
+                <div class="quiz-meta">
+                    <div class="quiz-counter">Question <span id="q-current">1</span> / <span id="q-total">5</span></div>
+                    <div class="quiz-timer-wrap">
+                        <span style="font-size:0.8rem;letter-spacing:1px;color:var(--muted);">TIME</span>
+                        <span id="quiz-timer">15</span>
+                    </div>
+                </div>
+                <div class="quiz-progress-bar">
+                    <div class="quiz-progress-fill" id="q-progress" style="width:20%"></div>
+                </div>
+
+                <div id="q-questions">
+                    <div class="quiz-question active">
+                        <p class="quiz-q-text">In which year did Ronaldo join Manchester United?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">2000</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,true)">2003</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">2005</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">2007</button>
+                        </div>
+                        <div class="quiz-feedback" id="q-fb">Correct! Ronaldo signed for Man Utd in August 2003 for £12.24 million.</div>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p class="quiz-q-text">How many Ballon d'Or awards has Ronaldo won?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">3</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">4</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,true)">5</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">6</button>
+                        </div>
+                        <div class="quiz-feedback" id="q-fb">He won in 2008, 2013, 2014, 2016, and 2017 — tied with Messi's record at the time.</div>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p class="quiz-q-text">What is Ronaldo's iconic celebration?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">The Worm</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,true)">The SIUUU</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">The Robot</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">The Moonwalk</button>
+                        </div>
+                        <div class="quiz-feedback" id="q-fb">SIUUUU! The iconic jump + turn + roar celebration that fans worldwide love to recreate.</div>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p class="quiz-q-text">How many Champions League titles has Ronaldo won?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">3</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">4</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,true)">5</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">6</button>
+                        </div>
+                        <div class="quiz-feedback" id="q-fb">1 with Man Utd (2008) and 4 with Real Madrid (2014, 2016, 2017, 2018).</div>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p class="quiz-q-text">In which year did Ronaldo join Real Madrid?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">2008</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,true)">2009</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">2010</button>
+                            <button class="quiz-option" onclick="pickAnswer(this,false)">2011</button>
+                        </div>
+                        <div class="quiz-feedback" id="q-fb">CR7 signed for Real Madrid in June 2009 for a then-world record £80 million fee.</div>
+                    </div>
+                </div>
+
+                <button class="quiz-btn" id="q-next-btn" onclick="nextQ()">Next Question →</button>
+            </div>
+
+            <div class="quiz-result" id="quiz-result">
+                <div class="result-emoji" id="result-emoji">🏆</div>
+                <div class="result-score" id="result-score">0/5</div>
+                <div class="result-label">Your Score</div>
+                <p class="result-msg" id="result-msg"></p>
+                <button class="quiz-btn" onclick="restartQ()">Play Again →</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LIFESTYLE -->
+<section id="lifestyle">
+    <div class="container" style="max-width:1100px;width:100%;padding:0 2rem;">
+        <div class="section-header">
+            <div class="section-eyebrow">Behind the Legend</div>
+            <h2 class="section-title">Fitness & <em>Lifestyle</em></h2>
+        </div>
+        <div class="lifestyle-grid">
+            <div class="lifestyle-card fade-in">
+                <div class="lc-icon">💪</div>
+                <div class="lc-title">Training Routine</div>
+                <ul class="lc-list">
+                    <li>High-intensity interval training</li>
+                    <li>Strength & conditioning 3× per week</li>
+                    <li>3D body scanning for muscle analysis</li>
+                    <li>Plyometric and explosive drills</li>
+                    <li>Speed and agility ladder work</li>
+                </ul>
+            </div>
+            <div class="lifestyle-card fade-in">
+                <div class="lc-icon">🥗</div>
+                <div class="lc-title">Nutrition Plan</div>
+                <ul class="lc-list">
+                    <li>High protein: chicken, tuna, avocado</li>
+                    <li>Complex carbs for sustained energy</li>
+                    <li>Zero sugar, zero alcohol policy</li>
+                    <li>6 small meals spaced evenly daily</li>
+                    <li>3+ litres of water every day</li>
+                </ul>
+            </div>
+            <div class="lifestyle-card fade-in">
+                <div class="lc-icon">🧘</div>
+                <div class="lc-title">Recovery & Sleep</div>
+                <ul class="lc-list">
+                    <li>5× 90-min sleep cycles per day</li>
+                    <li>Cryotherapy & ice bath sessions</li>
+                    <li>Dedicated massage + physiotherapy</li>
+                    <li>Mental focus and visualization</li>
+                    <li>Regular medical biometric testing</li>
+                </ul>
+            </div>
+            <div class="lifestyle-card fade-in">
+                <div class="lc-icon">🎯</div>
+                <div class="lc-title">Champion Mindset</div>
+                <ul class="lc-list">
+                    <li>Obsessive goal-setting approach</li>
+                    <li>"Never stop improving" mentality</li>
+                    <li>Welcomes criticism as fuel</li>
+                    <li>Leads by example in every session</li>
+                    <li>Relentless dedication to excellence</li>
+                </ul>
+            </div>
+        </div>
+        <div class="quotes-section">
+            <div class="quote-card">Your love makes me fly. Your hate makes me soar. Either way, you move me forward.</div>
+            <div class="quote-card">I have always believed that if you put in the work, the results will come.</div>
+            <div class="quote-card">Talent without working hard is nothing.</div>
+        </div>
+    </div>
+</section>
+
+<!-- FAN WALL -->
+<section id="fanwall">
+    <div class="fanwall-wrap">
+        <div class="section-header">
+            <div class="section-eyebrow">Community</div>
+            <h2 class="section-title">Fan <em>Wall</em></h2>
+        </div>
+        <p style="text-align:center;color:var(--muted);margin-bottom:2rem;font-size:0.9rem;">Leave your message for the GOAT. Why is CR7 special to you?</p>
+        <div class="fanwall-input-area">
+            <input class="fan-input" id="fan-input" type="text" placeholder="CR7 is the GOAT because..." maxlength="120">
+            <button class="fan-submit" onclick="postFanMsg()">Post →</button>
+        </div>
+        <div class="fan-messages" id="fan-messages"></div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-logo">CR7</div>
+    <p>© 2026 Cristiano Ronaldo Fan Site · Made with ❤️ by a devoted fan</p>
+    <p>This is an unofficial fan page celebrating the legacy of football's greatest player.</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
